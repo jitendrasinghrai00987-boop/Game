@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Jarvis Hub</string>
+    <string name="nav_core">Core</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_game">Aegis</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="core_idle_hint">Tap holographic core or mic to speak</string>
+    <string name="core_listening_hint">Listening… speak your directive</string>
+    <string name="core_thinking_hint">Neural core processing…</string>
+    <string name="core_speaking_hint">Jarvis speaking…</string>
+    <string name="command_input_hint">Ask Jarvis or control home…</string>
+</resources>
